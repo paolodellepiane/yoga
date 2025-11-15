@@ -47,12 +47,13 @@ resampleFilter = "lanczos"
 ############################# Caches ###############################
 [caches]
 [caches.images]
-dir = ":resourceDir/_gen"
+dir = ':cacheDir/images'
 maxAge = "720h"
 
 [caches.assets]
 dir = ":resourceDir/_gen"
 maxAge = "720h"
+
 
 ############################# Markup ###############################
 [markup]
@@ -168,3 +169,4 @@ weight = 2
 [Languages.fr.params]
 home = "Accueil"
 copyright = "Copyright &copy; 2020 Designed by [Themefisher](https://themefisher.com) & Developed by [Gethugothemes](https://gethugothemes.com)"
+
